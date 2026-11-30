@@ -1,11 +1,12 @@
 {
-  "latest": "1.1.0",
+  "latest": "1.1.1",
   "paid": false,
   "contact": "",
-  "download": "https://github.com/wowans1414/agent_news/releases/download/1.1.0/video-studio.zip",
+  "download": "https://github.com/wowans1414/agent_news/releases/download/1.1.1/video-studio.zip",
   "changes": {
     "1.0.0": "First version",
-    "1.1.0": "Faster editing: quick drafts first, automatic cutting of pauses and breaths, names and brands spelled right in subtitles, 5 ready subtitle styles, end cards and text behind you, sharper picture, no sound drops, natural iPhone colors. Optional add-ons: animated titles (HyperFrames) and a timeline editor in Ukrainian/Russian with flags for fixes."
+    "1.1.0": "Faster editing: quick drafts first, automatic cutting of pauses and breaths, names and brands spelled right in subtitles, 5 ready subtitle styles, end cards and text behind you, sharper picture, no sound drops, natural iPhone colors. Optional add-ons: animated titles (HyperFrames) and a timeline editor in Ukrainian/Russian with flags for fixes.",
+    "1.1.1": "Fixes go faster: quick drafts by default, full quality only when you like it. On \"Fix something\" you can mark spots with flags on a timeline. Name/brand dictionary now arrives with updates."
   },
   "news": [],
   "questions": [
