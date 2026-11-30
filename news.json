@@ -1,10 +1,11 @@
 {
-  "latest": "1.0.0",
+  "latest": "1.1.0",
   "paid": false,
   "contact": "",
-  "download": "https://github.com/wowans1414/agent_news/releases/download/1.0.0/video-studio.zip",
+  "download": "https://github.com/wowans1414/agent_news/releases/download/1.1.0/video-studio.zip",
   "changes": {
-    "1.0.0": "First version"
+    "1.0.0": "First version",
+    "1.1.0": "Optional add-ons: animated titles and motion graphics (HyperFrames); a timeline editor in Ukrainian/Russian where you mark spots to fix with flags (key M)."
   },
   "news": [],
   "questions": [
